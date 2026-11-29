@@ -23,7 +23,7 @@
 <body>
   <header class="bar">
     <div class="wrap">
-      <a class="name" href="./"><img class="mark" src="../media/logo-ship.svg" width="28" height="28" alt="">Варяги: придите и правьте</a>
+      <a class="name" href="./"><img class="mark" src="../media/logo-ship.svg" width="28" height="28" alt=""><span class="label">Варяги: придите и правьте</span></a>
       <nav class="lang" aria-label="Язык">
         <a href="../" hreflang="en" lang="en">EN</a>
         <span aria-current="true">RU</span>
@@ -89,20 +89,21 @@
 
     <section>
       <div class="wrap">
-                <div class="shots">
-          <figure><img src="../media/ru/shot-1.jpg" width="1600" height="900" loading="lazy" alt="Подряд на доске: дворы называют цены, один отказывается — занят другим подрядом."><figcaption>Подряд объявлен — двор отказывается и говорит почему.</figcaption></figure>
-          <figure><img src="../media/ru/shot-2.jpg" width="1600" height="900" loading="lazy" alt="Сенокос летом: полосы покоса, стог, двое косарей."><figcaption>Сенокос: каждый двор косит для себя, а не по приказу.</figcaption></figure>
-          <figure><img src="../media/ru/shot-3.jpg" width="1600" height="900" loading="lazy" alt="Ладья купца у пристани, на берегу рыбаки с удочками."><figcaption>Купец у пристани: серебро приходит и уходит только с ним.</figcaption></figure>
-          <figure><img src="../media/ru/shot-4.jpg" width="1600" height="900" loading="lazy" alt="Пир прибытия: три стола с гостями, князь в красном."><figcaption>Пир у князя: медовуха дружины уйдёт, а дворы запомнят.</figcaption></figure>
-          <figure><img src="../media/ru/shot-5.jpg" width="1600" height="900" loading="lazy" alt="Зима: дворы в снегу, дым из изб, люди за работой."><figcaption>Зима: каждый двор живёт тем, что запас летом.</figcaption></figure>
-          <figure><img src="../media/ru/shot-6.jpg" width="1600" height="900" loading="lazy" alt="Три двора весной, с дымом и людьми."><figcaption>Ни одного из этих домов ты не ставил сам — их построили дворы.</figcaption></figure>
+        <div class="shots">
+          <figure><a href="../media/ru/shot-1.jpg"><img src="../media/ru/shot-1.jpg" width="1600" height="900" loading="lazy" alt="Подряд на доске: дворы называют цены, один отказывается — занят другим подрядом."></a><figcaption>Подряд объявлен — двор отказывается и говорит почему.</figcaption></figure>
+          <figure><a href="../media/ru/shot-2.jpg"><img src="../media/ru/shot-2.jpg" width="1600" height="900" loading="lazy" alt="Сенокос летом: полосы покоса, стог, двое косарей."></a><figcaption>Сенокос: каждый двор косит для себя, а не по приказу.</figcaption></figure>
+          <figure><a href="../media/ru/shot-3.jpg"><img src="../media/ru/shot-3.jpg" width="1600" height="900" loading="lazy" alt="Ладья купца у пристани, на берегу рыбаки с удочками."></a><figcaption>Купец у пристани: серебро приходит и уходит только с ним.</figcaption></figure>
+          <figure><a href="../media/ru/shot-4.jpg"><img src="../media/ru/shot-4.jpg" width="1600" height="900" loading="lazy" alt="Пир прибытия: три стола с гостями, князь в красном."></a><figcaption>Пир у князя: медовуха дружины уйдёт, а дворы запомнят.</figcaption></figure>
+          <figure><a href="../media/ru/shot-5.jpg"><img src="../media/ru/shot-5.jpg" width="1600" height="900" loading="lazy" alt="Зима: дворы в снегу, дым из изб, люди за работой."></a><figcaption>Зима: каждый двор живёт тем, что запас летом.</figcaption></figure>
+          <figure><a href="../media/ru/shot-6.jpg"><img src="../media/ru/shot-6.jpg" width="1600" height="900" loading="lazy" alt="Три двора весной, с дымом и людьми."></a><figcaption>Ни одного из этих домов ты не ставил сам — их построили дворы.</figcaption></figure>
         </div>
       </div>
     </section>
 
     <section>
       <div class="wrap">
-        <p class="status">Демо — три игровых года, на русском и английском, — уже на тестировании. Выход в Steam — 2027.</p>
+        <p class="status">Демо — первые три игровых года, на русском и английском, — уже на тестировании. Выход в Steam — 2027.</p>
+        <p class="playtest"><a class="button" href="mailto:info@baidastudio.com?subject=%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5">Заявки на тестирование — на info@baidastudio.com</a></p>
       </div>
     </section>
   </main>
@@ -112,5 +113,13 @@
       <p><a href="mailto:info@baidastudio.com">info@baidastudio.com</a> · © 2026 Baida Studio LLC</p>
     </div>
   </footer>
+  <!-- the viewer of the screenshots (task 228 v4, site.js): a screenshot at its full size over the page -->
+  <dialog class="viewer">
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="close" type="button" aria-label="Закрыть">×</button>
+    <button class="prev" type="button" aria-label="Предыдущий кадр">‹</button>
+    <button class="next" type="button" aria-label="Следующий кадр">›</button>
+  </dialog>
+  <script src="../site.js" defer></script>
 </body>
 </html>

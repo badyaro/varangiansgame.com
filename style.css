@@ -1,5 +1,5 @@
 /* The landing page of the game (task 228): the colours and the fonts of the game's kit (docs/art/ui-style.md) — birch bark under the text, oak for the
-   frames, Kurale for the titles on the planks, Fira Sans for the rest. No script, no counter, no cookie. */
+   frames, Kurale for the titles on the planks, Fira Sans for the rest. No counter, no cookie; one small script (site.js, v4) without which the page still works. */
 
 @font-face {
   font-family: "Fira Sans";
@@ -94,6 +94,15 @@ a {
   font-family: "Kurale", Georgia, serif;
   font-size: 20px;
   text-decoration: none;
+}
+
+/* the name repeats the logo of the cover (task 228 v4): with the script it waits till the logo has scrolled away */
+.bar.watched .label {
+  transition: opacity 0.25s;
+}
+
+.bar.name-after-logo:not(.logo-gone) .label {
+  opacity: 0;
 }
 
 /* the ship of the favicon before the name (askold-graphics-linux, v3): the mark on the page, not in the tab alone */
@@ -317,6 +326,118 @@ h2 {
   font-size: 20px;
 }
 
+.shots a {
+  display: block;
+  cursor: zoom-in;
+}
+
+.shots a:focus-visible img,
+.shots a:hover img {
+  border-color: var(--amber);
+}
+
+/* the call to the playtest (task 228 v4): a plank button under the demo's line */
+.playtest {
+  margin: 14px 0 0;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  background: var(--oak);
+  color: var(--text-on-oak);
+  border: 2px solid var(--oak-light);
+  border-radius: 4px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.button:hover,
+.button:focus-visible {
+  border-color: var(--amber);
+}
+
+/* the viewer of the screenshots (task 228 v4): the picture as large as the screen lets it, the caption under it, three buttons on the oak */
+.viewer {
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  max-height: none;
+  margin: 0;
+  padding: 48px 56px 16px;
+  border: 0;
+  background: transparent;
+  color: var(--text-on-oak);
+}
+
+.viewer::backdrop {
+  background: rgba(20, 14, 10, 0.92);
+}
+
+.viewer figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  margin: 0;
+  pointer-events: none;
+}
+
+.viewer img {
+  max-width: 100%;
+  max-height: calc(100% - 3em);
+  object-fit: contain;
+  border: 3px solid var(--oak-light);
+  border-radius: 4px;
+  pointer-events: auto;
+}
+
+.viewer figcaption {
+  margin-top: 10px;
+  max-width: 48em;
+  text-align: center;
+  font-size: 16px;
+}
+
+.viewer button {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: var(--oak);
+  color: var(--text-on-oak);
+  border: 2px solid var(--oak-light);
+  border-radius: 4px;
+  font: 400 28px/1 "Fira Sans", system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.viewer button:hover,
+.viewer button:focus-visible {
+  border-color: var(--amber);
+}
+
+.viewer .close {
+  top: 4px;
+  right: 6px;
+}
+
+.viewer .prev,
+.viewer .next {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.viewer .prev {
+  left: 6px;
+}
+
+.viewer .next {
+  right: 6px;
+}
+
+
 footer {
   margin-top: 40px;
   padding: 20px 0 28px;
@@ -343,6 +464,26 @@ footer p {
   .bar .mark {
     width: 24px;
     height: 24px;
+  }
+
+  /* a phone: the arrows under the picture, not over it */
+  .viewer {
+    padding: 52px var(--gutter) 64px;
+  }
+
+  .viewer .prev,
+  .viewer .next {
+    top: auto;
+    bottom: 10px;
+    transform: none;
+  }
+
+  .viewer .prev {
+    left: calc(50% - 52px);
+  }
+
+  .viewer .next {
+    right: calc(50% - 52px);
   }
 
   /* a phone: the poster alone, the name and the hook under it on the oak */

@@ -23,7 +23,7 @@
 <body>
   <header class="bar">
     <div class="wrap">
-      <a class="name" href="./"><img class="mark" src="media/logo-ship.svg" width="28" height="28" alt="">Varangians: Come and Rule</a>
+      <a class="name" href="./"><img class="mark" src="media/logo-ship.svg" width="28" height="28" alt=""><span class="label">Varangians: Come and Rule</span></a>
       <nav class="lang" aria-label="Language">
         <span aria-current="true">EN</span>
         <a href="ru/" hreflang="ru" lang="ru">RU</a>
@@ -89,20 +89,21 @@
 
     <section>
       <div class="wrap">
-                <div class="shots">
-          <figure><img src="media/shot-1.jpg" width="1600" height="900" loading="lazy" alt="A contract on the board: households name their prices, and one refuses — busy with another contract."><figcaption>You post a contract — a household turns it down and says why.</figcaption></figure>
-          <figure><img src="media/shot-2.jpg" width="1600" height="900" loading="lazy" alt="Haymaking in summer: mown strips, a haystack, two mowers."><figcaption>Haymaking: every household mows for itself, not on orders.</figcaption></figure>
-          <figure><img src="media/shot-3.jpg" width="1600" height="900" loading="lazy" alt="The merchant's longship at the pier, fishers with rods on the bank."><figcaption>The merchant at the pier: silver comes and goes only with him.</figcaption></figure>
-          <figure><img src="media/shot-4.jpg" width="1600" height="900" loading="lazy" alt="The feast of the arrival: three tables of guests, the prince in red."><figcaption>The prince's feast: the retainers' mead is gone, and the households remember.</figcaption></figure>
-          <figure><img src="media/shot-5.jpg" width="1600" height="900" loading="lazy" alt="Winter: yards under snow, smoke from the houses, people at work."><figcaption>Winter: every household lives on what it stored in summer.</figcaption></figure>
-          <figure><img src="media/shot-6.jpg" width="1600" height="900" loading="lazy" alt="Three yards in spring, with smoke and people."><figcaption>You didn't place a single one of these houses — the households built them.</figcaption></figure>
+        <div class="shots">
+          <figure><a href="media/shot-1.jpg"><img src="media/shot-1.jpg" width="1600" height="900" loading="lazy" alt="A contract on the board: households name their prices, and one refuses — busy with another contract."></a><figcaption>You post a contract — a household turns it down and says why.</figcaption></figure>
+          <figure><a href="media/shot-2.jpg"><img src="media/shot-2.jpg" width="1600" height="900" loading="lazy" alt="Haymaking in summer: mown strips, a haystack, two mowers."></a><figcaption>Haymaking: every household mows for itself, not on orders.</figcaption></figure>
+          <figure><a href="media/shot-3.jpg"><img src="media/shot-3.jpg" width="1600" height="900" loading="lazy" alt="The merchant's longship at the pier, fishers with rods on the bank."></a><figcaption>The merchant at the pier: silver comes and goes only with him.</figcaption></figure>
+          <figure><a href="media/shot-4.jpg"><img src="media/shot-4.jpg" width="1600" height="900" loading="lazy" alt="The feast of the arrival: three tables of guests, the prince in red."></a><figcaption>The prince's feast: the retainers' mead is gone, and the households remember.</figcaption></figure>
+          <figure><a href="media/shot-5.jpg"><img src="media/shot-5.jpg" width="1600" height="900" loading="lazy" alt="Winter: yards under snow, smoke from the houses, people at work."></a><figcaption>Winter: every household lives on what it stored in summer.</figcaption></figure>
+          <figure><a href="media/shot-6.jpg"><img src="media/shot-6.jpg" width="1600" height="900" loading="lazy" alt="Three yards in spring, with smoke and people."></a><figcaption>You didn't place a single one of these houses — the households built them.</figcaption></figure>
         </div>
       </div>
     </section>
 
     <section>
       <div class="wrap">
-        <p class="status">A three-year demo, in English and Russian, is in testing now. Coming to Steam in 2027.</p>
+        <p class="status">A demo of the first three years, in English and Russian, is in testing now. Coming to Steam in 2027.</p>
+        <p class="playtest"><a class="button" href="mailto:info@baidastudio.com?subject=Playtest">Want to playtest the demo? Write to info@baidastudio.com</a></p>
       </div>
     </section>
   </main>
@@ -112,5 +113,13 @@
       <p><a href="mailto:info@baidastudio.com">info@baidastudio.com</a> · © 2026 Baida Studio LLC</p>
     </div>
   </footer>
+  <!-- the viewer of the screenshots (task 228 v4, site.js): a screenshot at its full size over the page -->
+  <dialog class="viewer">
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="close" type="button" aria-label="Close">×</button>
+    <button class="prev" type="button" aria-label="Previous screenshot">‹</button>
+    <button class="next" type="button" aria-label="Next screenshot">›</button>
+  </dialog>
+  <script src="site.js" defer></script>
 </body>
 </html>
