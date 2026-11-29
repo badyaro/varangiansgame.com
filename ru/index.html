@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Варяги: придите и правьте</title>
+  <meta name="description" content="Симулятор поселения на заре Руси, где ничего не построится, пока кто-то не согласится строить.">
+  <link rel="alternate" hreflang="en" href="https://varangiansgame.com/">
+  <link rel="alternate" hreflang="ru" href="https://varangiansgame.com/ru/">
+  <link rel="canonical" href="https://varangiansgame.com/ru/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Варяги: придите и правьте">
+  <meta property="og:description" content="Земля и казна — твои. Люди — нет.">
+  <meta property="og:url" content="https://varangiansgame.com/ru/">
+  <meta property="og:image" content="https://varangiansgame.com/media/key-art.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1072">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <a class="name" href="./"><img class="mark" src="../media/logo-ship.svg" width="28" height="28" alt="">Варяги: придите и правьте</a>
+      <nav class="lang" aria-label="Язык">
+        <a href="../" hreflang="en" lang="en">EN</a>
+        <span aria-current="true">RU</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- порядок версии 2 (задача 228): заставка, летопись, как играется, шесть черт, ролик, скриншоты, демо, контакт -->
+    <div class="cover">
+      <!-- шапка (задача 228 v3): петля городка; на узком экране и при уменьшении движения — только постер: источник там не подходит по media, видео не грузится -->
+      <video class="hero" autoplay muted loop playsinline preload="metadata" poster="../media/hero-loop.jpg" width="1600" height="750" aria-hidden="true">
+        <source src="../media/hero-loop.mp4" type="video/mp4" media="(min-width: 601px) and (prefers-reduced-motion: no-preference)">
+      </video>
+      <div class="title">
+        <div class="wrap top">
+          <div class="brand">
+            <h1><img class="logo" src="../media/logo-ru.webp" srcset="../media/logo-ru.webp 1x, ../media/logo-ru@2x.webp 2x" width="1200" height="498" alt="Варяги"></h1>
+            <p class="tagline">Придите и правьте</p>
+          </div>
+        </div>
+        <div class="wrap bottom">
+          <p class="hook">Земля и казна — твои. Люди — нет.</p>
+          <p class="sub">Симулятор поселения на заре Руси, где ничего не построится, пока кто-то не согласится строить.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="chronicle">
+      <div class="wrap">
+        <blockquote>«Земля наша велика и обильна, а порядка в ней нет. Приходите княжить и владеть нами».</blockquote>
+        <p>Так, по летописи, позвали варягов. Ты пришёл. Теперь ты князь небольшого городка на Днепре — и скоро поймёшь, что править здесь значит спрашивать.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="about">Ты не ставишь зданий и не назначаешь работников. Каждый двор живёт своим: едой, серебром, ремеслом и нуждами. Нужен дом, амбар или мост — объяви подряд и назови цену. А дальше городок отвечает, и каждый ответ — со своими причинами.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <ul class="features">
+          <li><strong>Не приказывай — спрашивай.</strong> Двор называет цену или отказывает — и говорит почему: «За зиму на своих ложках возьму 12 гривен, а ты даёшь 8».</li>
+          <li><strong>Цену не назначают — её находят.</strong> Те же дрова к концу лета дороже, чем к концу осени; плотник дёшев до жатвы и дорог посреди неё. Знать, когда спросить, — половина княжения.</li>
+          <li><strong>Слава тянет людей.</strong> Заказывай с умом — и Слава городка растёт. Приходят умелые пришлые: гончар, которому нужна мастерская, молодые пары, которым нужен дом, — и каждый хочет больше прежних.</li>
+          <li><strong>Каждый сезон на счету.</strong> Посеять и скосить, запасти дров до морозов, рубить лес зимой и ждать весеннего купца на пути по Днепру в Царьград.</li>
+          <li><strong>Свои дни у князя.</strong> Выехать с дружиной на ловы, наведаться к дворам, задать пир на медовуху, заказанную ещё осенью.</li>
+          <li><strong>За ответами ничего не спрятано.</strong> Каждое «да» и «нет» объяснено теми же числами, по которым оно решено, — и когда городок отказывает, видно, что заставит его согласиться.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ролик (задача 228 v3, A98): media/ru/trailer.mp4 с media/ru/trailer-poster.jpg, субтитры вшиты, голос и музыка; файл не в git (.gitignore), публикуется из бакета -->
+    <section class="clip">
+      <div class="wrap">
+        <video controls preload="none" playsinline width="1920" height="1080" poster="../media/ru/trailer-poster.jpg">
+          <source src="../media/ru/trailer.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+                <div class="shots">
+          <figure><img src="../media/ru/shot-1.jpg" width="1600" height="900" loading="lazy" alt="Подряд на доске: дворы называют цены, один отказывается — занят другим подрядом."><figcaption>Подряд объявлен — двор отказывается и говорит почему.</figcaption></figure>
+          <figure><img src="../media/ru/shot-2.jpg" width="1600" height="900" loading="lazy" alt="Сенокос летом: полосы покоса, стог, двое косарей."><figcaption>Сенокос: каждый двор косит для себя, а не по приказу.</figcaption></figure>
+          <figure><img src="../media/ru/shot-3.jpg" width="1600" height="900" loading="lazy" alt="Ладья купца у пристани, на берегу рыбаки с удочками."><figcaption>Купец у пристани: серебро приходит и уходит только с ним.</figcaption></figure>
+          <figure><img src="../media/ru/shot-4.jpg" width="1600" height="900" loading="lazy" alt="Пир прибытия: три стола с гостями, князь в красном."><figcaption>Пир у князя: медовуха дружины уйдёт, а дворы запомнят.</figcaption></figure>
+          <figure><img src="../media/ru/shot-5.jpg" width="1600" height="900" loading="lazy" alt="Зима: дворы в снегу, дым из изб, люди за работой."><figcaption>Зима: каждый двор живёт тем, что запас летом.</figcaption></figure>
+          <figure><img src="../media/ru/shot-6.jpg" width="1600" height="900" loading="lazy" alt="Три двора весной, с дымом и людьми."><figcaption>Ни одного из этих домов ты не ставил сам — их построили дворы.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="status">Демо — три игровых года, на русском и английском, — уже на тестировании. Выход в Steam — 2027.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><a href="mailto:info@baidastudio.com">info@baidastudio.com</a> · © 2026 Baida Studio LLC</p>
+    </div>
+  </footer>
+</body>
+</html>

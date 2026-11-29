@@ -1,26 +1,116 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Varangians: Come and Rule</title>
-<meta name="description" content="A settlement sim of Kyivan Rus' where the land and the treasury are yours — the people are not.">
-<style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #1d1a16; color: #efe6d6;
-         font: 18px/1.5 Georgia, "Times New Roman", serif; padding: 0 16px; text-align: center; }
-  h1 { font-size: 2rem; margin: 0 0 .5rem; letter-spacing: .02em; }
-  p { margin: .4rem 0; max-width: 34rem; }
-  a { color: #e3b56b; }
-  .ru { opacity: .8; margin-top: 1.5rem; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varangians: Come and Rule</title>
+  <meta name="description" content="A settlement sim at the dawn of Rus', where nothing gets built until someone agrees to build it.">
+  <link rel="alternate" hreflang="en" href="https://varangiansgame.com/">
+  <link rel="alternate" hreflang="ru" href="https://varangiansgame.com/ru/">
+  <link rel="canonical" href="https://varangiansgame.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Varangians: Come and Rule">
+  <meta property="og:description" content="You own the land and the treasury. Not the people.">
+  <meta property="og:url" content="https://varangiansgame.com/">
+  <meta property="og:image" content="https://varangiansgame.com/media/key-art.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1072">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <h1>Varangians: Come and Rule</h1>
-  <p>A settlement sim of Kyivan Rus' where the land and the treasury are yours — the people are not.</p>
-  <p>In development. Coming to Steam in 2027.</p>
-  <p class="ru">Варяги: придите и правьте — симулятор поселения Киевской Руси. Выход в Steam — 2027.</p>
-  <p><a href="mailto:info@baidastudio.com">info@baidastudio.com</a> · © 2026 Baida Studio LLC</p>
-</main>
+  <header class="bar">
+    <div class="wrap">
+      <a class="name" href="./"><img class="mark" src="media/logo-ship.svg" width="28" height="28" alt="">Varangians: Come and Rule</a>
+      <nav class="lang" aria-label="Language">
+        <span aria-current="true">EN</span>
+        <a href="ru/" hreflang="ru" lang="ru">RU</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- the order of version 2 (task 228): the cover, the chronicle, how it plays, six features, the clip, the screenshots, the demo, the contact -->
+    <div class="cover">
+      <!-- the hero (task 228 v3): the loop of the town, its poster alone on a narrow screen or with reduced motion — the source matches no media there, so nothing is loaded -->
+      <video class="hero" autoplay muted loop playsinline preload="metadata" poster="media/hero-loop.jpg" width="1600" height="750" aria-hidden="true">
+        <source src="media/hero-loop.mp4" type="video/mp4" media="(min-width: 601px) and (prefers-reduced-motion: no-preference)">
+      </video>
+      <div class="title">
+        <div class="wrap top">
+          <div class="brand">
+            <h1><img class="logo" src="media/logo-en.webp" srcset="media/logo-en.webp 1x, media/logo-en@2x.webp 2x" width="1200" height="399" alt="Varangians"></h1>
+            <p class="tagline">Come and Rule</p>
+          </div>
+        </div>
+        <div class="wrap bottom">
+          <p class="hook">You own the land and the treasury. Not the people.</p>
+          <p class="sub">A settlement sim at the dawn of Rus', where nothing gets built until someone agrees to build it.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="chronicle">
+      <div class="wrap">
+        <blockquote>"Our land is great and rich, but there is no order in it. Come and rule over us."</blockquote>
+        <p>So the chronicle says the Varangians were called. You came. Now you are the prince of a small town on the Dnipro — and you are about to learn that ruling here means asking.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="about">You never place a building and never assign a worker. Every household lives by its own food, silver, craft and wants. When the town needs a house, a storehouse or a bridge, you announce a contract and name your price. Then the town answers — and every answer comes with its reasons.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <ul class="features">
+          <li><strong>Ask, don't order.</strong> A household names its price or refuses — and says why: "This winter my own spoons earn me 12 grivnas. You offer 8."</li>
+          <li><strong>Every price is found, not set.</strong> The same firewood costs more by the end of summer than by the end of autumn; a carpenter is cheap before the harvest and dear in the middle of it. Knowing when to ask is half of ruling.</li>
+          <li><strong>Renown draws people.</strong> Commission well and the town's Renown grows. Skilled newcomers come — a potter wanting his workshop, young couples needing a house — and each of them wants more than the last.</li>
+          <li><strong>Every season counts.</strong> Sow and mow, lay in firewood before the frost, fell timber in winter, and wait for the spring merchant on his way down the Dnipro to Constantinople.</li>
+          <li><strong>The prince's own days.</strong> Ride into the woods with your retinue to hunt, visit the households, hold a feast with the mead you ordered last autumn.</li>
+          <li><strong>Nothing hidden behind the answers.</strong> Every yes and no is explained by the very numbers that decided it — so when the town says no, you can see what would make it say yes.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- the clip (task 228 v3, A98): media/trailer.mp4 with media/trailer-poster.jpg, the subtitles burnt in, narration and music; the file is not in git (.gitignore), it is published from the bucket -->
+    <section class="clip">
+      <div class="wrap">
+        <video controls preload="none" playsinline width="1920" height="1080" poster="media/trailer-poster.jpg">
+          <source src="media/trailer.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+                <div class="shots">
+          <figure><img src="media/shot-1.jpg" width="1600" height="900" loading="lazy" alt="A contract on the board: households name their prices, and one refuses — busy with another contract."><figcaption>You post a contract — a household turns it down and says why.</figcaption></figure>
+          <figure><img src="media/shot-2.jpg" width="1600" height="900" loading="lazy" alt="Haymaking in summer: mown strips, a haystack, two mowers."><figcaption>Haymaking: every household mows for itself, not on orders.</figcaption></figure>
+          <figure><img src="media/shot-3.jpg" width="1600" height="900" loading="lazy" alt="The merchant's longship at the pier, fishers with rods on the bank."><figcaption>The merchant at the pier: silver comes and goes only with him.</figcaption></figure>
+          <figure><img src="media/shot-4.jpg" width="1600" height="900" loading="lazy" alt="The feast of the arrival: three tables of guests, the prince in red."><figcaption>The prince's feast: the retainers' mead is gone, and the households remember.</figcaption></figure>
+          <figure><img src="media/shot-5.jpg" width="1600" height="900" loading="lazy" alt="Winter: yards under snow, smoke from the houses, people at work."><figcaption>Winter: every household lives on what it stored in summer.</figcaption></figure>
+          <figure><img src="media/shot-6.jpg" width="1600" height="900" loading="lazy" alt="Three yards in spring, with smoke and people."><figcaption>You didn't place a single one of these houses — the households built them.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="status">A three-year demo, in English and Russian, is in testing now. Coming to Steam in 2027.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><a href="mailto:info@baidastudio.com">info@baidastudio.com</a> · © 2026 Baida Studio LLC</p>
+    </div>
+  </footer>
 </body>
 </html>

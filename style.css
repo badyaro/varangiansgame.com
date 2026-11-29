@@ -1,0 +1,377 @@
+/* The landing page of the game (task 228): the colours and the fonts of the game's kit (docs/art/ui-style.md) — birch bark under the text, oak for the
+   frames, Kurale for the titles on the planks, Fira Sans for the rest. No script, no counter, no cookie. */
+
+@font-face {
+  font-family: "Fira Sans";
+  src: url("fonts/FiraSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  src: url("fonts/FiraSans-Medium.ttf") format("truetype");
+  font-weight: 500 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kurale";
+  src: url("fonts/Kurale-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --bark: #e6dcc6;
+  --bark-deep: #d9ccb0;
+  --oak: #3a2a20;
+  --oak-light: #5a4230;
+  --text: #3b2a1e;
+  --text-on-oak: #eadfc8;
+  --amber: #c8781e;
+  --muted: #6e5a48;
+  --gutter: 16px;
+  --width: 960px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  /* the footer at the bottom of a short page: the column fills the screen, the main part takes what is left */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bark);
+  color: var(--text);
+  font: 400 18px/1.55 "Fira Sans", system-ui, sans-serif;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* the bar on top: the name and the switch of the language */
+.bar {
+  background: var(--oak);
+  color: var(--text-on-oak);
+  border-bottom: 3px solid var(--oak-light);
+}
+
+.bar .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+}
+
+.bar .name {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Kurale", Georgia, serif;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+/* the ship of the favicon before the name (askold-graphics-linux, v3): the mark on the page, not in the tab alone */
+.bar .mark {
+  flex: none;
+  width: 28px;
+  height: 28px;
+}
+
+.lang {
+  display: flex;
+  gap: 4px;
+  font-size: 15px;
+}
+
+.lang a,
+.lang span {
+  padding: 4px 10px;
+  border: 1px solid var(--oak-light);
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.lang span {
+  background: var(--oak-light);
+}
+
+.lang a:hover,
+.lang a:focus-visible {
+  border-color: var(--amber);
+}
+
+/* the cover (task 228 v3): the loop of the town, the bronze name on top over a light gradient that keeps it read on the pale sky, the hook below over a dark one */
+.cover {
+  position: relative;
+  background: var(--oak);
+  color: var(--text-on-oak);
+}
+
+.cover .hero {
+  width: 100%;
+  max-height: 78vh;
+  min-height: 420px;
+  object-fit: cover;
+}
+
+.cover .title {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(to bottom, rgba(26, 18, 12, 0.62), rgba(26, 18, 12, 0.3) 30%, rgba(26, 18, 12, 0) 50%, rgba(26, 18, 12, 0) 58%, rgba(26, 18, 12, 0.85));
+}
+
+.cover .top {
+  padding-top: 28px;
+}
+
+.cover .bottom {
+  padding-bottom: 28px;
+}
+
+.cover h1 {
+  margin: 0;
+}
+
+/* the name and «Come and Rule» as one block, the line centred under the bronze (the operator 2026-11-27) */
+.brand {
+  width: min(100%, 520px);
+  text-align: center;
+}
+
+.brand .logo {
+  display: block;
+  width: 100%;
+}
+
+.logo {
+  width: min(100%, 520px);
+  filter: drop-shadow(0 2px 6px rgba(26, 18, 12, 0.55));
+}
+
+.tagline {
+  margin: 2px 0 0;
+  font-family: "Kurale", Georgia, serif;
+  font-size: clamp(20px, 3vw, 30px);
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 2px rgba(26, 18, 12, 0.9), 0 0 12px rgba(26, 18, 12, 0.75);
+}
+
+h1,
+h2 {
+  font-family: "Kurale", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: clamp(32px, 6vw, 56px);
+}
+
+/* the hook under the title, larger, and the line of what the game is under it (version 2) */
+.hook {
+  margin: 0 0 8px;
+  max-width: 34em;
+  font-family: "Kurale", Georgia, serif;
+  font-size: clamp(20px, 3vw, 28px);
+  line-height: 1.25;
+}
+
+.sub {
+  margin: 0;
+  max-width: 40em;
+  font-size: clamp(16px, 2vw, 19px);
+  opacity: 0.92;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+section {
+  padding: 40px 0 8px;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: clamp(24px, 3.6vw, 32px);
+}
+
+.about {
+  font-size: 20px;
+  max-width: 44em;
+  margin: 0;
+}
+
+/* the chronicle: the call of the Varangians in italics, the way in under it */
+.chronicle blockquote {
+  margin: 0 0 14px;
+  padding: 4px 0 4px 18px;
+  border-left: 4px solid var(--amber);
+  font-family: "Kurale", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(20px, 2.8vw, 26px);
+  line-height: 1.35;
+  max-width: 34em;
+}
+
+.chronicle p {
+  margin: 0;
+  font-size: 20px;
+  max-width: 44em;
+}
+
+/* the six features: three in a row on a computer, two on a tablet, one on a phone */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.features li {
+  padding: 18px 20px;
+  background: var(--bark-deep);
+  border-left: 4px solid var(--oak-light);
+  border-radius: 4px;
+}
+
+.features strong {
+  display: block;
+  margin-bottom: 6px;
+  font-family: "Kurale", Georgia, serif;
+  font-weight: 400;
+  font-size: 22px;
+}
+
+/* the clip and the screenshots */
+.clip video {
+  width: 100%;
+  background: var(--oak);
+  border: 3px solid var(--oak);
+  border-radius: 4px;
+}
+
+.shots {
+  display: grid;
+  /* two in a row on a computer — the six make three rows; one on a phone */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+  gap: 12px;
+}
+
+.shots figure {
+  margin: 0;
+}
+
+.shots figcaption {
+  margin-top: 6px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+/* a caption not written yet takes no room */
+.shots figcaption:empty {
+  display: none;
+}
+
+.shots img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 3px solid var(--oak);
+  border-radius: 4px;
+}
+
+.status {
+  font-size: 20px;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 20px 0 28px;
+  background: var(--oak);
+  color: var(--text-on-oak);
+  font-size: 15px;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  body {
+    font-size: 17px;
+  }
+
+  /* the name and the ship in one line beside the switch of the language */
+  .bar .name {
+    gap: 8px;
+    font-size: 17px;
+  }
+
+  .bar .mark {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* a phone: the poster alone, the name and the hook under it on the oak */
+  .cover .hero {
+    min-height: 0;
+  }
+
+  .cover .title {
+    position: static;
+    gap: 14px;
+    padding: 18px 0 24px;
+    background: var(--oak);
+  }
+
+  .cover .top,
+  .cover .bottom {
+    padding: 0 var(--gutter);
+  }
+
+  .about,
+  .status,
+  .chronicle p {
+    font-size: 18px;
+  }
+}
+
+/* the narrowest phones (360 px): the Russian name still in one line beside the ship and the switch */
+@media (max-width: 380px) {
+  .bar .name {
+    font-size: 15px;
+  }
+}

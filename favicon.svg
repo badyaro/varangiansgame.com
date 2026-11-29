@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Varangians">
+  <title>Varangians</title>
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0D49A"/>
+      <stop offset="0.55" stop-color="#C49248"/>
+      <stop offset="1" stop-color="#8A5E26"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#2A1D15"/>
+  <!-- mast and yard -->
+  <rect x="30.5" y="8" width="3" height="36" fill="url(#brass)"/>
+  <rect x="15" y="11" width="34" height="3" rx="1.5" fill="url(#brass)"/>
+  <!-- square sail, bellied, with two dark stripes -->
+  <path d="M17 14 H47 Q49 26 46 37 H18 Q15 26 17 14 Z" fill="url(#brass)"/>
+  <path d="M25 14 H29 Q29.6 26 29 37 H25 Q24.2 26 25 14 Z" fill="#2A1D15" opacity="0.55"/>
+  <path d="M35 14 H39 Q39.8 26 39 37 H35 Q35.6 26 35 14 Z" fill="#2A1D15" opacity="0.55"/>
+  <!-- hull: a long crescent, prow and stern curling up -->
+  <path d="M5 37 Q7 34 9.5 36 Q11 41 16 42 H48 Q53 41 54.5 36 Q57 34 59 37 Q58 44 52 48 Q45 52 32 52 Q19 52 12 48 Q6 44 5 37 Z" fill="url(#brass)"/>
+  <!-- prow head and stern curl -->
+  <path d="M54.5 36 Q55 28 59.5 26 Q61.5 26.5 60.5 29 Q58 30 58.4 35 Z" fill="url(#brass)"/>
+  <path d="M9.5 36 Q9 29 5 27.5 Q3 28 4 30.5 Q6 31.5 5.6 35.5 Z" fill="url(#brass)"/>
+  <!-- shields along the gunwale -->
+  <g fill="#2A1D15" opacity="0.6">
+    <circle cx="20" cy="45" r="2"/><circle cx="26" cy="46" r="2"/><circle cx="32" cy="46.3" r="2"/>
+    <circle cx="38" cy="46" r="2"/><circle cx="44" cy="45" r="2"/>
+  </g>
+  <!-- water line -->
+  <path d="M8 56 Q14 54 20 56 T32 56 T44 56 T56 56" fill="none" stroke="#C49248" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+</svg>
