@@ -294,18 +294,13 @@ h2 {
 
 .shots {
   display: grid;
-  /* two in a row on a computer, the first across the row; one on a phone */
+  /* two in a row on a computer — the eight make four rows; one on a phone */
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
   gap: 12px;
 }
 
 .shots figure {
   margin: 0;
-}
-
-/* the first, the board's refusal, across the whole row: the core of the game, and seven make no even grid (v4) */
-.shots figure:first-child {
-  grid-column: 1 / -1;
 }
 
 .shots figcaption {
