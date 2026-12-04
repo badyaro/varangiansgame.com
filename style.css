@@ -450,6 +450,81 @@ footer p {
   margin: 0;
 }
 
+/* the link to the section «Из истории» above the contact line of the footer (task 293) */
+footer .history-link {
+  margin-bottom: 6px;
+  font-family: "Kurale", Georgia, serif;
+  font-size: 18px;
+}
+
+/* the section «Из истории» (task 293): a page an excursion and the contents, built by tools/site-history.py */
+.history {
+  padding: 28px 0 8px;
+}
+
+.history h1 {
+  margin: 8px 0 18px;
+  font-size: clamp(28px, 4.6vw, 42px);
+}
+
+.history-text,
+.history-lead {
+  max-width: 40em;
+  margin: 0 0 18px;
+  font-size: 20px;
+}
+
+.history-sources {
+  max-width: 48em;
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.history-shot {
+  max-width: 40em;
+  margin: 0 0 20px;
+}
+
+.history-shot img {
+  border: 2px solid var(--oak-light);
+  border-radius: 4px;
+}
+
+.crumbs {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.crumbs a {
+  color: var(--oak-light);
+}
+
+.history-list {
+  max-width: 44em;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.history-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--bark-deep);
+}
+
+.history-list a {
+  font-family: "Kurale", Georgia, serif;
+  font-size: 22px;
+  text-decoration-color: var(--amber);
+}
+
+.history-list span {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
 @media (max-width: 560px) {
   body {
     font-size: 17px;
@@ -464,6 +539,17 @@ footer p {
   .bar .mark {
     width: 24px;
     height: 24px;
+  }
+
+  /* the switch of three languages (task 289): narrower buttons, so the name stays in one line down to 360 px */
+  .lang {
+    gap: 3px;
+    font-size: 14px;
+  }
+
+  .lang a,
+  .lang span {
+    padding: 3px 6px;
   }
 
   /* a phone: the arrows under the picture, not over it */
@@ -505,14 +591,21 @@ footer p {
 
   .about,
   .status,
-  .chronicle p {
+  .chronicle p,
+  .history-text,
+  .history-lead {
     font-size: 18px;
   }
 }
 
 /* the narrowest phones (360 px): the Russian name still in one line beside the ship and the switch */
 @media (max-width: 380px) {
+  .bar .wrap {
+    gap: 8px;
+  }
+
   .bar .name {
+    gap: 6px;
     font-size: 15px;
   }
 }
