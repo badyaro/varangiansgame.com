@@ -357,6 +357,50 @@ h2 {
   border-color: var(--amber);
 }
 
+/* the address for the news of the demo (task 316): one field and the plank button, one under the other on a phone */
+.notify {
+  margin: 22px 0 0;
+}
+
+.notify label {
+  display: block;
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.notify-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.notify input[type="email"] {
+  flex: 1 1 240px;
+  max-width: 380px;
+  min-width: 0;
+  padding: 10px 12px;
+  font: inherit;
+  color: inherit;
+  background: #fffaf0;
+  border: 2px solid var(--oak-light);
+  border-radius: 4px;
+}
+
+.notify input[type="email"]:focus-visible {
+  outline: none;
+  border-color: var(--amber);
+}
+
+.notify .button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.notify-note {
+  margin: 10px 0 0;
+  font-size: 15px;
+}
+
 /* the viewer of the screenshots (task 228 v4): the picture as large as the screen lets it, the caption under it, three buttons on the oak */
 .viewer {
   width: 100vw;

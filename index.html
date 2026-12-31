@@ -108,7 +108,16 @@
     <section>
       <div class="wrap">
         <p class="status">A demo covering the first three in-game years, in English, Ukrainian and Russian, is now in testing. Coming to Steam in 2027.</p>
-        <p class="playtest"><a class="button" href="mailto:info@baidastudio.com?subject=Playtest">Want to playtest the demo? Write to info@baidastudio.com</a></p>
+        <!-- task 316: the address goes to the studio's Google Form; the form's own page answers in a new tab, so a failure is seen. No script. -->
+        <form class="notify" action="https://docs.google.com/forms/d/e/1FAIpQLSetKHlnoFYzfmXCYwmIyEmNrWdLTbF3raDLx-Pv7y-8i55_6w/formResponse" method="post" target="_blank" rel="noopener">
+          <label for="notify-email">Hear from us when the demo is out</label>
+          <div class="notify-row">
+            <input id="notify-email" type="email" name="entry.667633460" placeholder="Your email" autocomplete="email" required>
+            <input type="hidden" name="entry.1540764167" value="en">
+            <button class="button" type="submit">Request the demo</button>
+          </div>
+          <p class="notify-note">Only news of the demo and the release. Your address goes to our Google Form and to nobody else; to be removed, write to <a href="mailto:info@baidastudio.com">info@baidastudio.com</a>. Want to playtest before that? Write to the same address.</p>
+        </form>
       </div>
     </section>
   </main>

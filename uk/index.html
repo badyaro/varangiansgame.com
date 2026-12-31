@@ -111,7 +111,16 @@
       <div class="wrap">
         <!-- the line of the demo (task 289, the operator 2026-12-04): the demo in all three languages -->
         <p class="status">Демо з першими трьома ігровими роками, українською, англійською та російською, уже на тестуванні. Вихід у Steam — у 2027 році.</p>
-        <p class="playtest"><a class="button" href="mailto:info@baidastudio.com?subject=%D0%A2%D0%B5%D1%81%D1%82%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F">Хочеш зіграти в демо? Напиши на info@baidastudio.com</a></p>
+        <!-- task 316: the address goes to the studio's Google Form; the form's own page answers in a new tab, so a failure is seen. No script. -->
+        <form class="notify" action="https://docs.google.com/forms/d/e/1FAIpQLSetKHlnoFYzfmXCYwmIyEmNrWdLTbF3raDLx-Pv7y-8i55_6w/formResponse" method="post" target="_blank" rel="noopener">
+          <label for="notify-email">Напишемо тобі, коли вийде демо</label>
+          <div class="notify-row">
+            <input id="notify-email" type="email" name="entry.667633460" placeholder="Твоя пошта" autocomplete="email" required>
+            <input type="hidden" name="entry.1540764167" value="uk">
+            <button class="button" type="submit">Запросити демо</button>
+          </div>
+          <p class="notify-note">Лише новини про демо й вихід гри. Адреса зберігається в нашій Google-формі, більше нікому не передаємо; видалити — напиши на <a href="mailto:info@baidastudio.com">info@baidastudio.com</a>. Хочеш тестувати раніше? Напиши туди ж.</p>
+        </form>
       </div>
     </section>
   </main>
