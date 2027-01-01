@@ -1,5 +1,5 @@
-// The landing's two touches (task 228 v4). The page reads and works without this script: a screenshot is a link to its full file,
-// and the bar shows the game's name.
+// The landing's touches (task 228 v4, 378). The page reads and works without this script: a screenshot is a link to its full file, the film
+// a link to YouTube, and the bar shows the game's name.
 (function () {
   "use strict";
 
@@ -58,6 +58,26 @@
     });
   }
 
+  // The film's picture gives way to YouTube's player at a press (task 378); a press with a key held opens YouTube as any link does.
+  function film() {
+    var link = document.querySelector("a.film");
+    if (!link) return;
+    link.addEventListener("click", function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      var player = document.createElement("iframe");
+      player.className = "film-player";
+      player.title = link.getAttribute("aria-label");
+      player.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      player.allowFullscreen = true;
+      player.referrerPolicy = "strict-origin-when-cross-origin";
+      player.src = "https://www.youtube-nocookie.com/embed/" + link.getAttribute("data-film") + "?autoplay=1&rel=0&hl=" + (document.documentElement.lang || "en");
+      link.parentNode.replaceChild(player, link);
+      player.focus();
+    });
+  }
+
   nameAfterLogo();
   viewer();
+  film();
 })();

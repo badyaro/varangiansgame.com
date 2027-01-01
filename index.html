@@ -20,7 +20,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=378">
 </head>
 <body>
   <header class="bar">
@@ -81,12 +81,14 @@
       </div>
     </section>
 
-    <!-- the clip (task 228 v3, A98): media/trailer.mp4 with media/trailer-poster.jpg, the subtitles burnt in, narration and music; the file is not in git (.gitignore), it is published from the bucket -->
+    <!-- the gameplay film (task 378, A299): a picture and a link; site.js puts YouTube's player in its place at a press, nothing is asked of YouTube before it -->
     <section class="clip">
       <div class="wrap">
-        <video controls preload="none" playsinline width="1920" height="1080" poster="media/trailer-poster.jpg">
-          <source src="media/trailer.mp4" type="video/mp4">
-        </video>
+        <a class="film" href="https://www.youtube.com/watch?v=Tr3DAQJAcfI" data-film="Tr3DAQJAcfI" target="_blank" rel="noopener" aria-label="Watch the gameplay film, 2 minutes 4 seconds, on YouTube">
+          <img src="media/film-poster.jpg" width="1280" height="720" loading="lazy" alt="The prince's guards with spears meet a leaping wolf in the tall grass.">
+          <span class="film-play" aria-hidden="true"></span>
+          <span class="film-time" aria-hidden="true">2:04</span>
+        </a>
       </div>
     </section>
 
@@ -136,7 +138,7 @@
     <button class="prev" type="button" aria-label="Previous screenshot">‹</button>
     <button class="next" type="button" aria-label="Next screenshot">›</button>
   </dialog>
-  <script src="site.js" defer></script>
-  <script src="count.js" defer></script>
+  <script src="site.js?v=378" defer></script>
+  <script src="count.js?v=378" defer></script>
 </body>
 </html>

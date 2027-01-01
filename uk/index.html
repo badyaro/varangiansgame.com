@@ -21,7 +21,7 @@
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style.css?v=378">
 </head>
 <body>
   <header class="bar">
@@ -83,12 +83,14 @@
       </div>
     </section>
 
-    <!-- the clip (task 289, A206): media/uk/trailer.mp4 with media/uk/trailer-poster.jpg, the Ukrainian voice-over; the file is not in git (.gitignore), it is published from the bucket (228/uk/trailer.mp4) -->
+    <!-- the gameplay film (task 378, A299): a picture and a link; site.js puts YouTube's player in its place at a press, nothing is asked of YouTube before it -->
     <section class="clip">
       <div class="wrap">
-        <video controls preload="none" playsinline width="1920" height="1080" poster="../media/uk/trailer-poster.jpg">
-          <source src="../media/uk/trailer.mp4" type="video/mp4">
-        </video>
+        <a class="film" href="https://www.youtube.com/watch?v=XEcWxvcGT5g" data-film="XEcWxvcGT5g" target="_blank" rel="noopener" aria-label="Дивитися ролик з ігровим процесом, 1 хвилина 50 секунд, на YouTube">
+          <img src="../media/uk/film-poster.jpg" width="1280" height="720" loading="lazy" alt="Дружинники князя з рогатинами зустрічають вовка у високій траві.">
+          <span class="film-play" aria-hidden="true"></span>
+          <span class="film-time" aria-hidden="true">1:50</span>
+        </a>
       </div>
     </section>
 
@@ -139,7 +141,7 @@
     <button class="prev" type="button" aria-label="Попередній кадр">‹</button>
     <button class="next" type="button" aria-label="Наступний кадр">›</button>
   </dialog>
-  <script src="../site.js" defer></script>
-  <script src="../count.js" defer></script>
+  <script src="../site.js?v=378" defer></script>
+  <script src="../count.js?v=378" defer></script>
 </body>
 </html>

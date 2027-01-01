@@ -20,7 +20,7 @@
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style.css?v=378">
 </head>
 <body>
   <header class="bar">
@@ -81,12 +81,14 @@
       </div>
     </section>
 
-    <!-- ролик (задача 228 v3, A98): media/ru/trailer.mp4 с media/ru/trailer-poster.jpg, субтитры вшиты, голос и музыка; файл не в git (.gitignore), публикуется из бакета -->
+    <!-- the gameplay film (task 378, A299): a picture and a link; site.js puts YouTube's player in its place at a press, nothing is asked of YouTube before it -->
     <section class="clip">
       <div class="wrap">
-        <video controls preload="none" playsinline width="1920" height="1080" poster="../media/ru/trailer-poster.jpg">
-          <source src="../media/ru/trailer.mp4" type="video/mp4">
-        </video>
+        <a class="film" href="https://www.youtube.com/watch?v=fiHRlk3Vj6U" data-film="fiHRlk3Vj6U" target="_blank" rel="noopener" aria-label="Смотреть ролик с игровым процессом, 2 минуты 7 секунд, на YouTube">
+          <img src="../media/ru/film-poster.jpg" width="1280" height="720" loading="lazy" alt="Дружинники князя с рогатинами встречают волка в высокой траве.">
+          <span class="film-play" aria-hidden="true"></span>
+          <span class="film-time" aria-hidden="true">2:07</span>
+        </a>
       </div>
     </section>
 
@@ -137,7 +139,7 @@
     <button class="prev" type="button" aria-label="Предыдущий кадр">‹</button>
     <button class="next" type="button" aria-label="Следующий кадр">›</button>
   </dialog>
-  <script src="../site.js" defer></script>
-  <script src="../count.js" defer></script>
+  <script src="../site.js?v=378" defer></script>
+  <script src="../count.js?v=378" defer></script>
 </body>
 </html>
