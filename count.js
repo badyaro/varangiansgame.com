@@ -25,6 +25,9 @@
   var film = document.querySelector("a.film");
   if (film) film.addEventListener("click", function () { tell("film-play"); });
 
+  var demo = document.querySelector("a.demo-link");
+  if (demo) demo.addEventListener("click", function () { tell("demo-got"); });
+
   var form = document.querySelector("form.notify");
   if (form) form.addEventListener("submit", function () { tell("demo-asked"); });
 })();
